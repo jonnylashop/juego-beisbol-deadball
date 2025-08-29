@@ -1,0 +1,23 @@
+{
+  "name": "juego-beisbol-deadball",
+  "version": "1.0.0",
+  "description": "Un juego de béisbol basado en tiradas de dados.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build step not defined'",
+    "test": "echo 'Test step not defined'"
+  },
+  "keywords": [
+    "beisbol",
+    "juego",
+    "tiradados",
+    "RPG"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
