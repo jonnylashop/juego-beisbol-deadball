@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Juego de Beisbol Deadball
 
 Este proyecto es un juego de beisbol basado en el sistema de tiradados, inspirado en el RPG Deadball de W. M. Akers. A continuación se detallan los archivos y su propósito dentro del proyecto.
@@ -38,3 +39,6 @@ Las contribuciones son bienvenidas. Si deseas mejorar el juego, por favor abre u
 ## Licencia
 
 Este proyecto está bajo la licencia MIT.
+=======
+# juego-beisbol-deadball
+>>>>>>> 5e259ba007745b2915fa701f2a9e6612a9fe4de0
