@@ -32,6 +32,9 @@ npm install
 
 Para iniciar el juego, puedes abrir el archivo `src/index.html` en tu navegador. Alternativamente, puedes configurar un servidor local para una mejor experiencia.
 
+## MySQL root clave
+purto 3307
+
 ## Contribuciones
 
 Las contribuciones son bienvenidas. Si deseas mejorar el juego, por favor abre un issue o un pull request.
