@@ -10,16 +10,40 @@
 </head>
 
 <body>
-    <div id="app" class="container py-5">
-        <h1 class="mb-4 text-center">Bienvenido al Juego de Beisbol Deadball</h1>
+    <div class="container py-5">
+        <h1 class="mb-4 text-center">Bienvenido a Deadball</h1>
+        <!-- Formulario de Registro -->
+        <div class="card mx-auto mb-4" style="max-width: 400px;">
+            <div class="card-body">
+                <h3 class="card-title text-center mb-3">Registro</h3>
+                <form id="form-registro">
+                    <div class="mb-3">
+                        <input type="text" class="form-control" id="registro-usuario" placeholder="Usuario" required>
+                    </div>
+                    <div class="mb-3">
+                        <input type="password" class="form-control" id="registro-password" placeholder="Contraseña" required>
+                    </div>
+                    <button type="submit" class="btn btn-success w-100">Registrarse</button>
+                </form>
+            </div>
+        </div>
+        <!-- Formulario de Login -->
         <div class="card mx-auto" style="max-width: 400px;">
-            <div class="card-body text-center">
-                <div id="resultado" class="display-4 mb-3"></div>
-                <button id="tirar-dados" class="btn btn-primary">Tirar Dados</button>
+            <div class="card-body">
+                <h3 class="card-title text-center mb-3">Iniciar Sesión</h3>
+                <form id="form-login">
+                    <div class="mb-3">
+                        <input type="text" class="form-control" id="login-usuario" placeholder="Usuario" required>
+                    </div>
+                    <div class="mb-3">
+                        <input type="password" class="form-control" id="login-password" placeholder="Contraseña" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Entrar</button>
+                </form>
             </div>
         </div>
     </div>
-    <script src="app.js"></script>
+    <script type="module" src="auth.js"></script>
 </body>
 
 </html>
